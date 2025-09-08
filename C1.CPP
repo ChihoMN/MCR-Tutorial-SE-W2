@@ -1,5 +1,5 @@
 // 根据checklist修改后的C1
-// 待修改为C2
+// 修改为C2
 #include <iostream>
 #include <stdio.h>
 #include <string>
